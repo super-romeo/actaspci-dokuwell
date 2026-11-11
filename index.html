@@ -15,6 +15,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="description" content="Para mantenedoras contra incendios: inventario de extintores y BIEs por cliente, revisiones en el móvil y acta en PDF al terminar.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="variant.css">
 <script src="smoke.js" defer></script>
 <!-- faq-jsonld:start -->
 <script type="application/ld+json">
@@ -73,38 +77,68 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header><div class="wrap">
-  <div class="logo"><a href="index.html" data-ev="click_logo_home">Actas PCI</a></div>
-  <nav class="top"><a href="#que" data-ev="click_nav_que">Qué obtienes</a><a href="price.html" data-ev="click_nav_precio">Precio</a><a href="#ejemplo" data-ev="click_nav_ejemplo">Ejemplo</a><a href="#start" data-ev="click_nav_start">Empezar</a></nav>
+<header><div class="shell">
+  <a class="home" href="index.html" data-ev="click_logo_home">Actas PCI</a>
+  <nav><a href="#que" data-ev="click_nav_que">Qué obtienes</a><a href="price.html" data-ev="click_nav_precio">Precio</a><a href="#ejemplo" data-ev="click_nav_ejemplo">Ejemplo</a><a href="#start" data-ev="click_nav_start">Empezar</a></nav>
 </div></header>
 
-<div class="wrap">
-  <div class="hero">
-    <h1>El acta de revisión PCI sale del inventario y de la revisión — firmada antes de irte</h1>
-    <p class="sub">Para empresas mantenedoras de PCI: cada cliente tiene su inventario de equipos — extintores, BIEs, detección, alarma, alumbrado de emergencia —, el técnico registra la revisión en el móvil y el acta y el certificado de revisión en PDF se generan al terminar, con la firma del cliente.</p>
-    <a class="cta" href="price.html" data-ev="cta_click">Lo necesito</a>
-    <p class="cta-note">Servicio en preparación · En esta página no se acepta ningún pago</p>
-  </div>
+<main class="shell">
+  <section class="split">
+    <div class="stack">
+      <p class="meta rise"><span class="dot"></span> Para empresas mantenedoras de PCI</p>
+      <h1 class="rise" style="--i:1" data-len="long">El acta de revisión PCI sale del inventario y de la revisión&nbsp;<span class="soft">— firmada antes de irte</span></h1>
+      <p class="rise" style="--i:2">Para empresas mantenedoras de PCI: cada cliente tiene su inventario de equipos — extintores, BIEs, detección, alarma, alumbrado de emergencia —, el técnico registra la revisión en el móvil y el acta y el certificado de revisión en PDF se generan al terminar, con la firma del cliente.</p>
+      <a class="button rise" style="--i:3" href="price.html" data-ev="cta_click">Lo necesito</a>
+      <p class="meta rise" style="--i:4">Servicio en preparación · En esta página no se acepta ningún pago</p>
+    </div>
+    <figure class="window rise" style="--i:2"><svg aria-hidden="true" focusable="false" class="shot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><rect x="80" y="80" width="1040" height="640" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="130" y="165" font-size="36" font-weight="600" fill="#0a1524">Inventario de equipos</text><line x1="130" y1="210" x2="1070" y2="210" stroke="#dde2ea" stroke-width="3" fill="none" /><rect x="130" y="260" width="44" height="44" rx="8" fill="#12397a" /><rect x="200" y="270" width="380" height="24" rx="10" fill="#dde2ea" /><rect x="130" y="340" width="44" height="44" rx="8" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="200" y="350" width="320" height="24" rx="10" fill="#b9c3d2" /><rect x="130" y="420" width="44" height="44" rx="8" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="200" y="430" width="360" height="24" rx="10" fill="#dde2ea" /><rect x="130" y="500" width="44" height="44" rx="8" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="200" y="532" font-size="32" fill="#0a1524">en el móvil</text><rect x="680" y="260" width="390" height="400" rx="20" fill="#dfe8f7" /><text x="720" y="340" font-size="32" font-weight="600" fill="#0a1524">Plazos</text><rect x="740" y="400" width="270" height="50" rx="16" fill="#ffffff" /><rect x="740" y="470" width="270" height="50" rx="16" fill="#12397a" /><rect x="740" y="540" width="270" height="50" rx="16" fill="#ffffff" /></svg></figure>
+    <dl class="facts">
+      <div><dt>Para</dt><dd>Empresas mantenedoras</dd></div>
+      <div><dt>Acta</dt><dd>Acta de revisión</dd></div>
+      <div><dt>Móvil</dt><dd>En el móvil</dd></div>
+      <div><dt>Servicio</dt><dd>En preparación</dd></div>
+    </dl>
+  </section>
 
   <section id="que" data-view="features_view">
-    <h2>Qué obtienes</h2>
-    <div class="grid">
-      <div class="card"><b>Inventario de equipos</b><span>Cada equipo del cliente con su tipo, ubicación y fechas.</span><br><a class="btn" href="price.html" data-ev="feature_inventario">Lo necesito</a></div>
-      <div class="card"><b>Revisión en el móvil</b><span>Resultado, anomalías y fotos equipo por equipo.</span><br><a class="btn" href="price.html" data-ev="feature_revision">Lo necesito</a></div>
-      <div class="card"><b>Acta y certificado</b><span>Acta y certificado de revisión en PDF generados al terminar.</span><br><a class="btn" href="price.html" data-ev="feature_acta">Lo necesito</a></div>
-      <div class="card"><b>Plazos</b><span>Próximas revisiones trimestrales, anuales y quinquenales en el calendario.</span><br><a class="btn" href="price.html" data-ev="feature_plazos">Lo necesito</a></div>
+    <div class="stack"><h2>Qué obtienes</h2></div>
+    <div class="bento">
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="80" y="70" width="640" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="145" font-size="32" font-weight="600" fill="#0a1524">Inventario de equipos</text><rect x="120" y="200" width="44" height="44" rx="8" fill="#12397a" /><polyline points="130,222 142,236 158,206" fill="none" stroke="#ffffff" stroke-width="4" /><rect x="190" y="210" width="430" height="24" rx="10" fill="#dde2ea" /><rect x="120" y="280" width="44" height="44" rx="8" fill="#12397a" /><polyline points="130,302 142,316 158,286" fill="none" stroke="#ffffff" stroke-width="4" /><rect x="190" y="290" width="360" height="24" rx="10" fill="#b9c3d2" /><rect x="120" y="360" width="44" height="44" rx="8" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="190" y="370" width="400" height="24" rx="10" fill="#dde2ea" /><rect x="120" y="440" width="44" height="44" rx="8" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="190" y="450" width="300" height="24" rx="10" fill="#dde2ea" /></svg></div>
+        <h3>Inventario de equipos</h3><p>Cada equipo del cliente con su tipo, ubicación y fechas.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_inventario">Lo necesito</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="250" y="50" width="300" height="500" rx="36" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="290" y="140" font-size="30" font-weight="600" fill="#0a1524">en el móvil</text><rect x="290" y="180" width="220" height="40" rx="10" fill="#12397a" /><rect x="290" y="240" width="220" height="40" rx="10" fill="#dde2ea" /><rect x="290" y="300" width="180" height="40" rx="10" fill="#b9c3d2" /><rect x="290" y="360" width="220" height="40" rx="10" fill="#dfe8f7" /><circle cx="400" cy="480" r="22" fill="#dde2ea" /></svg></div>
+        <h3>Revisión en el móvil</h3><p>Resultado, anomalías y fotos equipo por equipo.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_revision">Lo necesito</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="150" y="70" width="500" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="190" y="145" font-size="32" font-weight="600" fill="#0a1524">Acta y certificado</text><rect x="190" y="190" width="380" height="22" rx="8" fill="#dde2ea" /><rect x="190" y="236" width="320" height="22" rx="8" fill="#b9c3d2" /><rect x="190" y="282" width="400" height="22" rx="8" fill="#dde2ea" /><rect x="190" y="328" width="260" height="22" rx="8" fill="#dde2ea" /><circle cx="500" cy="440" r="52" fill="#dfe8f7" stroke="#12397a" stroke-width="4" /><polyline points="472,440 492,462 532,404" fill="none" stroke="#12397a" stroke-width="6" /></svg></div>
+        <h3>Acta y certificado</h3><p>Acta y certificado de revisión en PDF generados al terminar.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_acta">Lo necesito</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="80" y="70" width="640" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="150" font-size="36" font-weight="600" fill="#0a1524">Plazos</text><rect x="140" y="210" width="110" height="80" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="270" y="210" width="110" height="80" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="400" y="210" width="110" height="80" rx="10" fill="#12397a" /><rect x="530" y="210" width="110" height="80" rx="10" fill="#dde2ea" /><rect x="140" y="320" width="110" height="80" rx="10" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><rect x="270" y="320" width="110" height="80" rx="10" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><rect x="400" y="320" width="110" height="80" rx="10" fill="#b9c3d2" /><rect x="530" y="320" width="110" height="80" rx="10" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><rect x="140" y="430" width="500" height="40" rx="12" fill="#dfe8f7" /></svg></div>
+        <h3>Plazos</h3><p>Próximas revisiones trimestrales, anuales y quinquenales en el calendario.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_plazos">Lo necesito</a>
+      </article>
     </div>
   </section>
 
-  <section id="ejemplo" data-view="example_view">
-    <h2>Ejemplo (datos ficticios)</h2>
-    <p class="fine">Mantenedora PCI con 4 técnicos en Zaragoza. En una nave con 31 extintores, 6 BIEs y central de detección, el técnico revisa cada equipo en el móvil, anota un extintor con el precinto roto y una BIE con la manguera deteriorada. El encargado firma en la pantalla, y el acta y el certificado llegan por correo antes de que el técnico salga.</p>
-    <a class="cta" href="price.html" data-ev="click_cta_after_example">Elegir plan</a>
+  <section id="ejemplo" data-view="example_view" class="split flip">
+    <div class="stack">
+      <h2>Ejemplo</h2>
+      <p>Mantenedora PCI con 4 técnicos en Zaragoza. En una nave con 31 extintores, 6 BIEs y central de detección, el técnico revisa cada equipo en el móvil, anota un extintor con el precinto roto y una BIE con la manguera deteriorada. El encargado firma en la pantalla, y el acta y el certificado llegan por correo antes de que el técnico salga.</p>
+    <a class="button" href="price.html" data-ev="click_cta_after_example">Elegir plan</a>
+    </div>
+<svg aria-hidden="true" focusable="false" class="shot reveal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><line x1="240" y1="150" x2="960" y2="150" stroke="#dde2ea" stroke-width="6" fill="none" /><circle cx="240" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><circle cx="600" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><circle cx="960" cy="150" r="22" fill="#12397a" /><text x="240" y="230" font-size="32" font-weight="600" fill="#0a1524" text-anchor="middle">en el móvil</text><text x="600" y="230" font-size="32" font-weight="600" fill="#0a1524" text-anchor="middle">precinto roto</text><text x="960" y="230" font-size="32" font-weight="600" fill="#0a1524" text-anchor="middle">por correo</text><rect x="140" y="320" width="920" height="380" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="190" y="410" font-size="36" font-weight="600" fill="#0a1524">Acta y certificado</text><rect x="190" y="470" width="640" height="32" rx="10" fill="#dde2ea" /><rect x="190" y="530" width="480" height="32" rx="10" fill="#b9c3d2" /><circle cx="900" cy="580" r="48" fill="#dfe8f7" stroke="#12397a" stroke-width="4" /><polyline points="874,580 894,602 930,548" fill="none" stroke="#12397a" stroke-width="6" /></svg>
   </section>
 <!-- seo-tekst:start -->
-  <section id="opis">
-    <h2>Cómo funciona</h2>
-    <p>Una empresa mantenedora de instalaciones de protección contra incendios revisa cada año miles de equipos en los locales de sus clientes: extintores, bocas de incendio equipadas, sistemas de detección y alarma, alumbrado de emergencia. Cada revisión termina con un acta y un certificado que el cliente debe conservar y que el técnico firma.</p>
+  <section id="opis" class="split flip">
+    <div class="stack"><h2>Cómo funciona</h2></div>
+    <div class="stack">
+      <p>Una empresa mantenedora de instalaciones de protección contra incendios revisa cada año miles de equipos en los locales de sus clientes: extintores, bocas de incendio equipadas, sistemas de detección y alarma, alumbrado de emergencia. Cada revisión termina con un acta y un certificado que el cliente debe conservar y que el técnico firma.</p>
     <p>En muchas mantenedoras el trabajo se hace todavía con hojas de papel y plantillas. El técnico anota los equipos a mano, la oficina transcribe por la tarde, el inventario de cada cliente vive en una hoja de cálculo distinta y los plazos de las próximas revisiones se calculan a mano, con el riesgo de que alguno se pase.</p>
     <p>El servicio parte del inventario. Cada cliente tiene su lista de equipos, con su tipo, ubicación, número de serie y fechas de fabricación, retimbrado o última revisión. El inventario se importa una vez desde una hoja de cálculo y se mantiene al día con cada visita.</p>
     <p>En la revisión, el técnico abre el cliente en el móvil y recorre los equipos uno a uno: resultado, anomalías encontradas —presión, precinto, manguera, señalización, accesibilidad— y fotos cuando hacen falta. Un equipo que hay que sustituir o retimbrar queda marcado al momento.</p>
@@ -114,31 +148,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Cada cliente tiene su historial: todas las actas, certificados, anomalías y sustituciones. Cuando lo pide el cliente, una aseguradora o una inspección, el historial se encuentra en segundos.</p>
     <p>Empezar lleva una tarde: los datos de la empresa y su habilitación, los técnicos y los clientes con su inventario. El servicio funciona en el navegador y en el móvil, sin instalar nada.</p>
     <p>El servicio está pensado para empresas mantenedoras de PCI pequeñas y medianas, también autónomos. Está en preparación: primero comprobamos si las mantenedoras lo necesitan. La empresa sigue siendo responsable del mantenimiento realizado y del cumplimiento de la normativa.</p>
+    </div>
   </section>
   <section id="faq">
-    <h2>Preguntas frecuentes</h2>
-    <h3>¿Para quién es?</h3>
-    <p>Para empresas mantenedoras de protección contra incendios en España, también autónomos.</p>
-    <h3>¿Qué equipos se pueden revisar?</h3>
-    <p>Extintores, BIEs, sistemas de detección y alarma, alumbrado de emergencia y otros equipos del inventario.</p>
-    <h3>¿Se generan el acta y el certificado?</h3>
-    <p>Sí, en PDF a partir del inventario y de la revisión, con la firma del cliente en la pantalla.</p>
-    <h3>¿Hay que instalar algo?</h3>
-    <p>No, funciona en el navegador y en el móvil.</p>
-    <h3>¿Puedo usarlo ya?</h3>
-    <p>Todavía no. El servicio está en preparación y comprobamos si las mantenedoras lo necesitan.</p>
+    <div class="stack"><h2>Preguntas frecuentes</h2></div>
+    <div class="rows">
+      <div class="split flip"><h3>¿Para quién es?</h3><p>Para empresas mantenedoras de protección contra incendios en España, también autónomos.</p></div>
+      <div class="split flip"><h3>¿Qué equipos se pueden revisar?</h3><p>Extintores, BIEs, sistemas de detección y alarma, alumbrado de emergencia y otros equipos del inventario.</p></div>
+      <div class="split flip"><h3>¿Se generan el acta y el certificado?</h3><p>Sí, en PDF a partir del inventario y de la revisión, con la firma del cliente en la pantalla.</p></div>
+      <div class="split flip"><h3>¿Hay que instalar algo?</h3><p>No, funciona en el navegador y en el móvil.</p></div>
+      <div class="split flip"><h3>¿Puedo usarlo ya?</h3><p>Todavía no. El servicio está en preparación y comprobamos si las mantenedoras lo necesitan.</p></div>
+    </div>
   </section>
 <!-- seo-tekst:end -->
-  <section id="start" data-view="start_view">
-    <h2>Añade tu empresa</h2>
-    <p><label>Número de técnicos<br><select data-ev-focus="form_start" style="margin-top:6px;padding:8px;font-size:16px"><option value="">— elige —</option><option>1</option><option>2–4</option><option>5–10</option><option>Más de 10</option></select></label></p>
-    <a class="cta" href="price.html" data-ev="form_submit_click">Empezar</a>
+  <section id="start" data-view="start_view" class="split">
+    <div class="stack">
+      <h2>Añade tu empresa</h2>
+    </div>
+    <div class="tile stack">
+      <label>Número de técnicos<select data-ev-focus="form_start"><option value="">— elige —</option><option>1</option><option>2–4</option><option>5–10</option><option>Más de 10</option></select></label>
+      <a class="button" href="price.html" data-ev="form_submit_click">Empezar</a>
+    </div>
   </section>
-</div>
+</main>
 
-<footer><div class="wrap">
+<footer><div class="shell">
+  <p><b>Actas PCI</b></p>
   <p><a href="privacy.html" data-ev="click_legal_privacy">Privacidad</a></p>
-  <p class="muted">Actas, certificados e inventarios para tu empresa. La empresa sigue siendo responsable del mantenimiento y del cumplimiento de la normativa.</p>
+  <p>Actas, certificados e inventarios para tu empresa. La empresa sigue siendo responsable del mantenimiento y del cumplimiento de la normativa.</p>
 </div></footer>
 
 </body>
